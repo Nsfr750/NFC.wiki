@@ -2,15 +2,15 @@ Welcome to the official documentation for the NFC Tool. This documentation provi
 
 ## Table of Contents
 
-1. [Getting Started](getting_started.md)
-2. [Installation Guide](installation.md)
-3. [User Guide](user_guide.md)
-4. [Supported Operations](supported_operations.md)
-5. [Troubleshooting](troubleshooting.md)
-6. [FAQ](faq.md)
-7. [API Reference](api_reference.md)
-8. [Contributing](contributing.md)
-9. [License](license.md)
+1. Getting Started
+2. Installation Guide
+3. User Guide
+4. Supported Operations
+5. Troubleshooting
+6. FAQ
+7. API Reference
+8. Contributing
+9. License
 
 ## Overview
 
